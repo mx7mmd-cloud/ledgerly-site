@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ledgerly: accounting that nobody can quietly change</title>
+<meta name="description" content="Accounting and invoicing software for small and medium businesses, and for the accountants who look after them.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#1e1b4b">
+<link rel="icon" href="img/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to the page</a>
+
+<div class="top">
+  <header class="wrap bar">
+    <a class="brand" href="#main"><img src="img/icon.svg" alt="" width="32" height="32">Ledgerly</a>
+    <a class="bar-link" href="mailto:colmanimpex@gmail.com">Email us</a>
+  </header>
+
+  <main id="main" class="wrap hero">
+    <div class="pitch">
+      <h1>Accounting that nobody can quietly change</h1>
+      <p>Ledgerly is accounting and invoicing software for small and medium businesses, and for the accountants who look after them.</p>
+      <a class="button" href="mailto:colmanimpex@gmail.com">Email us about Ledgerly</a>
+    </div>
+
+    <section class="sheet" aria-labelledby="try">
+      <div class="sheet-head">
+        <h2 id="try">Change any amount and see what happens</h2>
+        <p>Each entry carries a seal made from its own details and the seal before it.</p>
+      </div>
+      <table>
+        <thead><tr><th scope="col">No.</th><th scope="col">Entry</th><th scope="col" class="num">Amount</th><th scope="col" class="num">Seal</th></tr></thead>
+        <tbody id="rows">
+          <tr><td>1</td><td>Desks sold to Blue Lagoon<span>1 December</span></td><td class="num"><input inputmode="numeric" autocomplete="off" value="58,000" aria-label="Amount of entry 1"></td><td class="num seal"></td></tr>
+          <tr><td>2</td><td>Office rent<span>3 December</span></td><td class="num"><input inputmode="numeric" autocomplete="off" value="12,500" aria-label="Amount of entry 2"></td><td class="num seal"></td></tr>
+          <tr><td>3</td><td>Paid to timber supplier<span>8 December</span></td><td class="num"><input inputmode="numeric" autocomplete="off" value="21,400" aria-label="Amount of entry 3"></td><td class="num seal"></td></tr>
+          <tr><td>4</td><td>Received from Blue Lagoon<span>15 December</span></td><td class="num"><input inputmode="numeric" autocomplete="off" value="58,000" aria-label="Amount of entry 4"></td><td class="num seal"></td></tr>
+          <tr><td>5</td><td>Salaries<span>24 December</span></td><td class="num"><input inputmode="numeric" autocomplete="off" value="34,000" aria-label="Amount of entry 5"></td><td class="num seal"></td></tr>
+        </tbody>
+      </table>
+      <div class="verdict" id="verdict">
+        <p role="status" id="verdict-text">All 5 entries match their seals.</p>
+        <button type="button" id="undo" hidden>Put it back</button>
+      </div>
+    </section>
+  </main>
+</div>
+
+<section class="wrap block after">
+  <div class="lead">
+    <h2>Corrections are welcome. Silent ones show up.</h2>
+    <p>Everyone makes mistakes in their books. In Ledgerly you fix an entry by posting a corrected version, and the old one stays on record with who changed it and when. One click checks the whole history, back to the first entry.</p>
+  </div>
+  <img class="strip" src="img/audit.webp" width="1600" height="253" alt="The audit trail page after a check. It says the chain is intact and every entry matches.">
+</section>
+
+<section class="wrap block split">
+  <div>
+    <h2>Raise the invoice and the books are done</h2>
+    <p>Turn a quote into an invoice, then record the payment. The invoice and the payment post to the accounts by themselves, with the tax worked out.</p>
+    <dl>
+      <dt>Sales</dt><dd>Quotes, orders, invoices, credit notes and payments, with PDFs to send.</dd>
+      <dt>Purchases</dt><dd>Orders, bills, expenses and payments, with approval before a bill is posted.</dd>
+      <dt>Reports</dt><dd>Trial balance, profit and loss and balance sheet, each opening down to the entry behind a figure.</dd>
+    </dl>
+  </div>
+  <img class="screen" src="img/invoice.webp" width="1600" height="978" loading="lazy" alt="An issued invoice in Ledgerly with three lines, the tax on each, and the total still open.">
+</section>
+
+<section class="people">
+  <div class="wrap block split flip">
+    <img class="screen" src="img/balance.webp" width="1600" height="955" loading="lazy" alt="A balance sheet in Ledgerly, with groups open to show the accounts inside them.">
+    <div>
+      <h2>The owner, the accountant and the auditor open the same books</h2>
+      <dl>
+        <dt>The owner</dt><dd>sees cash, what customers owe and profit, and decides who can do what.</dd>
+        <dt>The accountant</dt><dd>keeps the books day to day, with entry built for the keyboard.</dd>
+        <dt>The auditor</dt><dd>gets read-only access until a date you set, and each view is logged.</dd>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<section class="wrap block">
+  <div class="lead">
+    <h2>Each country’s rules, one country at a time</h2>
+    <p>The accounting is shared. Tax and invoice rules are built separately for each country.</p>
+  </div>
+  <dl class="places">
+    <div><dt>India</dt><dd>Works today with goods and services tax. Not launched yet.</dd></div>
+    <div><dt>United Arab Emirates</dt><dd>In development.</dd></div>
+    <div><dt>Qatar</dt><dd>Planned next, with local accountants.</dd></div>
+  </dl>
+</section>
+
+<section class="close">
+  <div class="wrap">
+    <h2>Try it with us before launch</h2>
+    <p>We’re looking for accounting firms and small businesses to use Ledgerly early and tell us what’s wrong with it.</p>
+    <a class="button" href="mailto:colmanimpex@gmail.com">colmanimpex@gmail.com</a>
+  </div>
+</section>
+
+<footer class="wrap foot"><p>© 2026 Ledgerly. All rights reserved.</p><p>The entries and screens on this page show a made-up company.</p></footer>
+<script src="site.js"></script>
+</body>
+</html>
